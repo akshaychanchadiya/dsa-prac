@@ -21,7 +21,7 @@ public class Second_Largest {
                 second = first;
                 first = a[j];
             }
-            //else if (a[j]<first && a[j]>second) {
+            else if (a[j]<first && a[j]>second) {
                 second = a[j];
             }
         }
