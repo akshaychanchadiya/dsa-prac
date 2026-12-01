@@ -9,7 +9,7 @@ public class ValidPalindrome {
             System.out.println("Palindrome");
         }
         else {
-            System.out.println("Not a Palindrome");
+           // System.out.println("Not a Palindrome");
         }
     }
 }
