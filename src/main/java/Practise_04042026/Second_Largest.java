@@ -13,7 +13,7 @@ public class Second_Largest {
             a[i] = sc.nextInt();
         }
 
-        int first = 0;
+        //int first = 0;
         int second = 0;
 
         for(int j =0 ; j < a.length; j++) {
